@@ -10,5 +10,5 @@
 * Mobile Country code
 * Mobile Network code
 
-[안드로이드에서 더 알 수 있는것](https://github.com/eungikimme/flutter_sim_info/안드로이드용-데이터)
+[안드로이드에서 더 알 수 있는것](https://github.com/eungikimme/flutter_sim_info/wiki/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C%EC%9A%A9-%EB%8D%B0%EC%9D%B4%ED%84%B0)
 * 현제 없음
