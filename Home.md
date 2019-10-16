@@ -3,7 +3,7 @@
 설치,사용법은 [리드미](https://github.com/eungikimme/flutter_sim_info)를 참고하세요
 
 
-[공통 데이터](https://github.com/eungikimme/flutter_sim_info/공통-데이터)
+[공통 데이터](https://github.com/eungikimme/flutter_sim_info/wiki/%EA%B3%B5%ED%86%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0)
 * Allows Voip
 * Carrier Name
 * ISO country code
