@@ -1,5 +1,14 @@
-심 데이터를 얻는데 플랫폼의 차이가 있습니다.
+이 위키에서는 얻을 수 있는 데이터, 그리고 그 데이터가 무엇인지, 어떤 메서드로 가져오는지에 대해 설명합니다.
 
-1. 공통 데이터
+설치,사용법은 [리드미](https://github.com/eungikimme/flutter_sim_info)를 참고하세요
 
-2. 안드로이드용 데이터
+
+[공통 데이터](링크)
+* Allows Voip
+* Carrier Name
+* ISO country code
+* Mobile Country code
+* Mobile Network code
+
+[안드로이드에서 더 알 수 있는것](링크)
+* 현제 없음
