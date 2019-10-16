@@ -1,1 +1,5 @@
-Welcome to the flutter_sim_info wiki!
+심 데이터를 얻는데 플랫폼의 차이가 있습니다.
+
+1. 공통 데이터
+
+2. 안드로이드용 데이터
